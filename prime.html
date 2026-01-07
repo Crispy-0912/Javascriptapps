@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Prime</title>
+  </head>
+  <body>
+    <h1 id="title">Prime</h1>
+    <input type="number" id="num" placeholder="Enter a number" />
+    <button onclick="primeNumber()">Check</button>
+    <p id="result"></p>
+    <script>
+      function primeNumber() {
+        const num = parseFloat(document.getElementById("num").value);
+        let i = true;
+        for (
+          let num = 2;
+          num < 999999999999999999999999999999999999999999999999999999999999999;
+          i++
+        ) {
+          if (num % i === 0) {
+            i = false;
+            break;
+          }
+        }
+        document.getElementById("result").textContent = i
+          ? num + " is Prime"
+          : num + " is not Prime";
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+var age = 25;
+console.log(age);
+var age = 18;
+console.log(age);
+let marks = 60;
+console.log(marks);
+marks = 100;
+console.log(marks);
+const country = "India";
+console.log(country);

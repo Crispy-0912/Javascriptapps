@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="signupvalidate.js"></script>
+    <title>Document</title>
+  </head>
+  <body>
+    <header>Please signup here!!!</header>
+    <br>
+    <form
+      onsubmit="return signupvalidate()"
+    >
+      <label for="username">Enter UserName:</label>
+      <input type="text" id="username" name="username" />
+      <br /><br />
+      <label for="password">Enter Password:</label>
+      <input type="password" id="password" name="password" />
+      <br /><br />
+      <label for="confirmpassword">Confirm password:</label>
+      <input type="password" id="confirmpassword" name="confirmpassword" />
+      <br ></br>
+      <label for="gender">Select Gender:</label>
+      <input type="radio" id="male" name="gender" value="Male"/>
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="Female"/>
+      <label for="female">Female</label><br></br>
+      <label for="mobileno">Enter MobileNumber:</label>
+      <input type="number" id="mobileno" name="mobileno" />
+      <br></br>
+      <label for="dob">Enter DOB:</label>
+      <input type="date" id="dob" name="dob" />
+      <br></br>
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" />
+      <br></br>
+<label for="address">Enter Address:</label>
+      <input type="address" id="address" name="address" />
+      <br></br>
+      <label for="qualifiation">Select Qualification:</label>
+      <select id="qualifiation" name="qualifiation" >
+        <option value=""></option>
+        <option value="ssc">SSC</option>
+        <option value="Intermediate">Intermediate</option>
+        <option value="btech">B.Tech</option>
+        </select>
+      <br></br>
+      <label for="skills">Choose your Skills:</label>
+      <select id="skills" name="skills" >
+        <option value=""></option>
+        <option value="java">Java</option>
+        <option value="html5">HTML5</option>
+        <option value="css3">CSS3</option>
+        <option value="javascript">JavaScript</option>
+        </select>
+      <br></br>
+      <label for="shift">Preferred Shift:</label>
+      <input type="checkbox" id="day" name="shift" value="DayShift">
+      <label for="day">DayShift</label>
+      <input type="checkbox" id="night" name="shift" value="NightShift">
+      <label for="night">NightShift</label>
+      <input type="checkbox" id="dayx" name="shift" value="DayShift/NightShift">
+      <label for="daynight">DayShift/NightShift</label>
+      <br></br>
+      <label for="file">Upload your resume:</label>
+      <input type="file" id="file" name="file" />
+      <br></br>
+      <input type="submit" value="Register" />
+      <input type="reset" value="Reset" />
+      <br></br>
+    </form>
+  </body>
+</html>
